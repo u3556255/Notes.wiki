@@ -1,14 +1,14 @@
 #### 0. 为什么学习Python？
-#### 1. 数据科学
+#### 数据科学
 这是许多程序员学习Python的一个最大的原因。是什么让Python成为数据科学和机器学习的首选语言？不久之前R语言不是最好的吗？我认为Python提供关于AI、DataScience、机器学习PyBrain，NumPy和PyMySQL的库和框架就是其中一个原因。
 
-#### 2.机器学习
+####机器学习
 这也是为什么程序员学习Python的另一个原因。
 
-#### 3.网站开发
+#### 网站开发
 优质的开发是学习Python的另一个原因。它提供了许多好的库和框​​架，例如Django和Flask使Web开发变得非常简单。PHP中需要花费数小时的任务可以在几分钟内完成。Python也被用于网络爬虫。像Reddit这样互联网上的一些流行网站是使用Python构建的。
 
-#### 4.库和框架
+#### 库和框架
 Python有满足不同需求的库。Django和Flask是Web开发中最受欢迎的两个，而NumPy和SciPy是用于数据科学的。实际上，Python拥有最好的机器学习和数据科学库集合，如TensorFlow，Scikit-Learn，Keras，Pandas等等。
 
 ####4. 库和框架

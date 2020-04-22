@@ -72,6 +72,6 @@ IronPython和Jython类似，只不过IronPython是运行在微软.Net平台上�
 #### 6. 请至少列举5个 PEP8 规范（越多越好）。
 这是一份关于一致性的风格指南。这份风格指南的风格一致性是非常重要的。更重要的是项目的风格一致性。在一个模块或函数的风格一致性是最重要的。这里提供的指导原则主要用于提升代码的可读性，使得在大量的Python代码中保持一致。
 #### 英文版 https://www.python.org/dev/peps/pep-0008/
-####中文版 https://www.cnblogs.com/bymo/p/9567140.html#_label0
+#### 中文版 https://www.cnblogs.com/bymo/p/9567140.html#_label0
 
 

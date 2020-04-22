@@ -83,8 +83,7 @@ IronPython和Jython类似，只不过IronPython是运行在微软.Net平台上�
  #### 9            00001001
  #### 12           00001100
 #### 再将以上二进制拼接起来计算十进制结果：00001010 00000011 00001001 00001100 = ？
-'''
-ip = "10.3.9.12"
+```ip = "10.3.9.12"
 L = ip.split(".")
 temp = []
 for i in L:
@@ -96,7 +95,7 @@ for i in range(len(temp)):
         temp[i] = "0"*(8-len(temp[i])) + temp[i]
 res = "".join(temp)
 print(int(res, 2))
-'''
+```
 
 
 

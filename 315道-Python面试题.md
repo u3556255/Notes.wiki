@@ -210,3 +210,11 @@ range返回的是一个list对象，而xrange返回的是一个生成器对象(x
 xrange则不会直接生成一个list，而是每次调用返回其中的一个值，内存空间使用极少，因而性能非常好。<br/>
 Python 3.x已经去掉xrange，全部用range代替
 
+#### 18. 文件操作时：xreadlines和readlines的区别？
+python3已经没有这个xreadlines的方法了
+
+xreadlines返回的是一个生成器类型,python3已经没有改方法.
+readlines返回的是一个列表: [‘第一行\n’, ‘第二行\n’, ‘第三行’]
+
+这俩的区别类似于xrange和range，在使用的时候感觉不出来区别，但是二者返回值类型不一样，带有x的返回值是生成器，不带的返回值是列表
+

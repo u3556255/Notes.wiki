@@ -192,4 +192,13 @@ https://medium.com/@rahul77349/machine-code-vs-byte-code-vs-object-code-vs-sourc
 val = 1 if 条件成立 else 2
 ```
 
+#### 14. 列举 Python2和Python3的区别？
+https://www.zhihu.com/question/19698598/answer/206703788
+
+#### 15. 用一行代码实现数值交换：
+```
+a = 1
+b = 2
+a, b = b, a
+```
 

@@ -181,13 +181,15 @@ https://medium.com/@rahul77349/machine-code-vs-byte-code-vs-object-code-vs-sourc
 #### 13. 三元运算规则以及应用场景？
 三元运算又称三目运算，是对简单的条件语句的简写，如：<br/>
 简单条件语句
-```1 if 条件成立:
+```
+1 if 条件成立:
 2     val = 1
 3 else:
 4     val = 2
 ```
 改成三元运算：
-```val = 1 if 条件成立 else 2
+```
+val = 1 if 条件成立 else 2
 ```
 
 

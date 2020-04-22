@@ -108,12 +108,12 @@ v4 = 0 and 2 or 1
 v5 = 0 and 2 or 1 or 4
 v6 = 0 or False and 1
 
-print(v1)  #1
-print(v2)  #3
-print(v3)  #0
-print(v4)  #1
-print(v5)  #1
-print(v6)  #False
+print(v1)  # 1
+print(v2)  # 3
+print(v3)  # 0
+print(v4)  # 1
+print(v5)  # 1
+print(v6)  # False
 ```
 #### 解释
 1.and的优先级要大于or

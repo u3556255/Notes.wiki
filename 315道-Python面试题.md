@@ -100,6 +100,26 @@ print(int(res, 2))
 Python的最大递归层数是可以设置的,默认的在window上的最大递归层数是998
 可以通过sys.setrecursionlimit()进行设置,但是一般默认不会超过3925-3929这个范围。
 
+#### 10. 求结果：
+```v1 = 1 or 3
+v2 = 1 and 3
+v3 = 0 and 2 and 1
+v4 = 0 and 2 or 1
+v5 = 0 and 2 or 1 or 4
+v6 = 0 or False and 1
+
+print(v1)  #1
+print(v2)  #3
+print(v3)  #0
+print(v4)  #1
+print(v5)  #1
+print(v6)  #False
+```
+#### 解释
+1.and的优先级要大于or
+2.a and b语句的输出全看a的Boolean值，如果a为True，输出b；反之，如果a为False，输出a
+3.a or b语句的输出也全看a的Boolean值，如果a为True，输出a；反之，如果a为False，输出b
+
 
 
 

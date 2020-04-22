@@ -172,6 +172,10 @@ UTF-8 的编码规则很简单，只有二条：
 #### 参考 https://zhuanlan.zhihu.com/p/38333902
 
 #### 12. 字节码和机器码的区别？
+字节码目的是方便跨平台使用。
+Python有许多不同IDE（对应不同编译器），也能在许多不同平台使用，因此：
+Python IDE的编译器把source code编译成Bytecode而不需要理会平台。
+Python虚拟机把Bytecode转换成machine code而不需要理会Python的IDE环境
 https://medium.com/@rahul77349/machine-code-vs-byte-code-vs-object-code-vs-source-code-vs-assembly-code-812c9780f24c
 
 

@@ -202,6 +202,11 @@ b = 2
 a, b = b, a
 ```
 
-#### 16.Python3和Python2中 int 和 long的区别？
+#### 16. Python3和Python2中 int 和 long的区别？
 python3里面没有long类型，只有int类型
+
+#### 17. xrange和range的区别？
+range返回的是一个list对象，而xrange返回的是一个生成器对象(xrange object)。<br/>
+xrange则不会直接生成一个list，而是每次调用返回其中的一个值，内存空间使用极少，因而性能非常好。<br/>
+Python 3.x已经去掉xrange，全部用range代替
 

@@ -12,6 +12,8 @@
 #### 库和框架
 Python有满足不同需求的库。Django和Flask是Web开发中最受欢迎的两个，而NumPy和SciPy是用于数据科学的。实际上，Python拥有最好的机器学习和数据科学库集合，如TensorFlow，Scikit-Learn，Keras，Pandas等等。
 
+#### 1. 3、Python和Java、PHP、C、C#、C++等其他语言的对比？
+
 C 属编译型语言，Python 属解释型语言
 
 #### 2. 简述解释型和编译型编程语言？

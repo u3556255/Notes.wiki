@@ -178,6 +178,16 @@ Python IDE的编译器把source code编译成Bytecode而不需要理会平台。
 Python虚拟机把Bytecode转换成machine code而不需要理会Python的IDE环境
 https://medium.com/@rahul77349/machine-code-vs-byte-code-vs-object-code-vs-source-code-vs-assembly-code-812c9780f24c
 
-
+#### 13. 三元运算规则以及应用场景？
+三元运算又称三目运算，是对简单的条件语句的简写，如：<br/>
+简单条件语句
+```1 if 条件成立:
+2     val = 1
+3 else:
+4     val = 2
+```
+改成三元运算：
+```val = 1 if 条件成立 else 2
+```
 
 

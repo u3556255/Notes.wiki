@@ -171,6 +171,9 @@ UTF-8 的编码规则很简单，只有二条：
 
 #### 参考 https://zhuanlan.zhihu.com/p/38333902
 
+#### 12. 字节码和机器码的区别？
+https://medium.com/@rahul77349/machine-code-vs-byte-code-vs-object-code-vs-source-code-vs-assembly-code-812c9780f24c
+
 
 
 

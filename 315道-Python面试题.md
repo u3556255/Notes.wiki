@@ -202,3 +202,6 @@ b = 2
 a, b = b, a
 ```
 
+#### 16.Python3和Python2中 int 和 long的区别？
+python3里面没有long类型，只有int类型
+

@@ -220,3 +220,16 @@ readlines返回的是一个列表: [‘第一行\n’, ‘第二行\n’, ‘第
 
 #### 19. 列举布尔值为False的常见值？
 
+```
+print("1. ", bool(0))
+print("2. ", bool(-0))
+print("3. ", bool(None))
+print("4. ", bool())
+print("5. ", bool(False))
+print("6. ", bool([]))
+print("7. ", bool(()))
+print("8. ", bool({}))
+print("9. ", bool(0j))
+print("10. ", bool(0.0))
+```
+

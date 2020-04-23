@@ -261,3 +261,7 @@ id就是对象地址，可以通过内置函数id()查看对象引用的地址�
 
 #### 25. 简述Python的深浅拷贝以及应用场景？
 https://www.cnblogs.com/doublexi/p/8745792.html
+
+#### 26. Python垃圾回收机制？
+https://zhuanlan.zhihu.com/p/62282961<br/>
+https://www.cnblogs.com/libochou/p/10150048.html

@@ -238,3 +238,9 @@ print("10. ", bool(0.0))
 元组：len(), max()<br/>
 字典：keys(), values(), items(), pop(), get(), len()<br/>
 
+#### 21. lambda表达式格式以及应用场景？
+lambda表达式，通常是在需要一个函数，但是又不想费神去命名一个函数的场合下使用，也就是指匿名函数。
+```
+add = lambda x, y : x+y
+print(add(1,2))  # 结果为3
+```

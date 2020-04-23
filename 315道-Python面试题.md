@@ -254,7 +254,10 @@ print(add(1,2))  # 结果为3
 #### 23. *arg和**kwarg作用
 https://www.jianshu.com/p/e0d4705e8293
 
-#### is和==的区别
+#### 24. is和==的区别
 id就是对象地址，可以通过内置函数id()查看对象引用的地址。<br/>
 判断a is b的时候，实际上比较的是id(a)==id(b)。<br/>
 写成a==b时候，实际上比较的是id(a)这个地址指向的值是不是和id(b)这个地址指向值一样。
+
+25. 简述Python的深浅拷贝以及应用场景？
+https://www.cnblogs.com/doublexi/p/8745792.html

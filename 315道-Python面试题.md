@@ -250,3 +250,6 @@ print(add(1,2))  # 结果为3
 1). 空语句 do nothing <br/>
 2). 保证格式完整 <br/>
 3). 保证语义完整 <br/>
+
+#### 23. *arg和**kwarg作用
+https://www.jianshu.com/p/e0d4705e8293

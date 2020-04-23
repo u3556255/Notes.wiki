@@ -232,4 +232,9 @@ print("8. ", bool({}))
 print("9. ", bool(0j))
 print("10. ", bool(0.0))
 ```
+#### 20. 字符串、列表、元组、字典每个常用的5个方法？
+字符串：strip(), split(), index(), find(), replace(), count(), startswith(), endswith()<br/>
+列表：append(), insert(), extend(), remove(), pop(), reverse()<br/>
+元组：len(), max()<br/>
+字典：keys(), values(), items(), pop(), get(), len()<br/>
 

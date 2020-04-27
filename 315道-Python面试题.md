@@ -265,3 +265,13 @@ https://www.cnblogs.com/doublexi/p/8745792.html
 #### 26. Python垃圾回收机制？
 https://zhuanlan.zhihu.com/p/62282961<br/>
 https://www.cnblogs.com/libochou/p/10150048.html
+
+#### 27. 求结果 
+```v = dict.fromkeys([ 'k1' , 'k2' ],[])
+v['k1'].append(666)
+print(v)  # 结果等于{'k1': [666],'k2': [666]}
+v[‘k1’] = 777
+print(v)  # 结果等于{'k1': 777,'k2': [666]}
+# 因为value是可变对象，并且使用append来添加元素，所有value的对象引用不变。
+```
+

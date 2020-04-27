@@ -1,5 +1,6 @@
 #### 机器学习的定义
-
+####机器学习并没有公认定义，只有比较广泛流行的少数定义，如下
+#### 定义一：
 Arthur Samuel<br/>
 
 塞缪尔（Samuel）在1959年发明了“机器学习”一词<br/>
@@ -9,4 +10,12 @@ Arthur Samuel<br/>
 Samuel 用这个程序推翻了以往“机器无法超越人类，不能像人一样写代码和学习”这一传统认识。而他对“机器学习”的定义是：<br/>
 
 不需要确定性编程就可以赋予机器某项技能的研究领域<br/>
+
+#### 定义二：
+Tom Mitchell 1998年提出一种机器学习的定义：<br/>
+A computer program is said to learn from experience E with respect to some task T and some performance measure P, if its performance on T, as measured by P, improves with experience E.<br/>
+
+Mitchell长期从事机器学习、认知神经学科等研究，全世界最经典应用最广的机器学习教材，就出自他之手。在全球机器学习领域，Mitchell教授是公认的行业“教父”，Machine Learning第一人。<br/>
+
+这些还不够——Mitchell还担任全球高校AI领域排名第一的卡内基梅隆大学（CMU）计算机科学学院院长（而他的前任院长Andrew Moore ，正是刚刚到谷歌任职AI负责人代替李飞飞的人）。1997年，他在CMU联合创立了自动化学习和探索中心，该中心是全球的高校中首个机器学习系，也是首个开设机器学习博士课程的机构。从1997年至2016年，Mitchell一直是该系的负责人。
 

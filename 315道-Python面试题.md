@@ -299,3 +299,57 @@ print('\n'.join([' '.join([f'{y} * {x} = {x * y}' for y in range(1, x+1)]) for x
 #### 32. 如何安装第三方模块？以及用过哪些第三方模块？
 使用官方推荐的setuptools的包管理工具，easy -- install和pip。<br/>
 Tkinter, urllib, math, pandas模块等
+
+#### 33. 至少列举8个常用模块都有那些？
+sys, Matplotlib, urllib, scrapy, random, re, sys, os, pandas, numpy
+
+#### 34.re的match和search区别？
+https://zhidao.baidu.com/question/1991735811507417747.html
+
+#### 35. 什么是正则的贪婪匹配？
+尽可能的去匹配符合规则的字符，非贪婪模式后面加？（尽可能少的匹配）
+
+#### 36. 求结果：a.[i % 2 for i in range(10)]  b.(i % 2 for i in range(10))
+a = [0, 1, 0, 1, 0, 1, 0, 1, 0, 1]<br/>
+2、b = 是生成器表达式（generator）
+
+#### 37. 求结果：a. 1 or 2 b. 1 and 2 c. 1 < (2==2) d. 1 < 2 == 2
+a = 1<br/>
+b = 2<br/>
+c = False
+d = True
+
+#### 38. def func(a, b=[]) 这种写法有什么坑？
+https://www.cnblogs.com/zhuifeng-mayi/p/9201047.html
+
+#### 39. 如何实现 “1, 2, 3” 变成 ['1', '2', '3'] ?
+```
+s = "1,2,3"
+res = s.split(",")
+print(res)
+```
+
+#### 40. 如何实现['1', '2', '3']变成[1, 2, 3] ?
+（略）
+
+#### 41. 比较：a = [1, 2, 3] 和 b1 = [(1), (2), (3)] 以及 b2 = [(1,),(2,),(3,)] 的区别？
+1、a和b相同<br/>
+2、b1表示的列表元素为整数，b2表示的是列表元素是元祖
+
+#### 42. 如何用一行代码生成[1,4,9,16,25,36,49,64,81,100] ?
+···
+print([x**2 for x in range(1,11)])
+···
+
+#### 43. 一行代码实现删除列表中重复的值?
+使用list（set（））
+
+#### 44. 如何在函数中设置一个全局变量？
+Global变量名
+
+#### 45.
+
+
+
+
+

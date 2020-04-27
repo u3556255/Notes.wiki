@@ -38,4 +38,8 @@ Mitchell长期从事机器学习、认知神经学科等研究，全世界最经
 ### 无监督学习
 
 #### 应用
-谷歌新闻：把类似主题新闻放到一处展示
+- 谷歌新闻：把类似主题新闻放到一处展示<br/>
+- Organize computing clusters<br/>
+- Social network analysis<br/>
+- Market segmentation<br/>
+- Astronomical data analysis<br/>

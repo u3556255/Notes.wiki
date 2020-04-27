@@ -282,3 +282,6 @@ def num():
 print([m(2) for m in num()])  # 结果是[6, 6, 6, 6]
 # 将return返回生成器表达式就返回[0,2,4,6]
 ```
+
+29、列举常见的内置函数？
+len, bin, hex, oct, dir, max, min, type, int

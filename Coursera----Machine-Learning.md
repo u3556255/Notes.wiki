@@ -1,5 +1,6 @@
 ### 机器学习的编程语言
-用Octave做prototype，再用其他语言（C++, Jave, Python构建正式工程）。Octave的特点是快且对于机器学习而言语法方便。
+用Octave/Matlab做prototype，再用其他语言（C++, Jave, Python构建正式工程）。Octave的特点是快且对于机器学习而言语法方便。<br/>
+Octave和Matlab专门被优化来实现快速矢量化计算，这对机器学习非常有用。
 
 ### 机器学习的定义
 #### 机器学习并没有公认定义，只有比较广泛流行的少数定义，如下

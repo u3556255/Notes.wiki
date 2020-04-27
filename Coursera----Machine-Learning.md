@@ -43,3 +43,4 @@ Mitchell长期从事机器学习、认知神经学科等研究，全世界最经
 - Social network analysis<br/>
 - Market segmentation<br/>
 - Astronomical data analysis<br/>
+- 鸡尾酒聚会算法（在嘈杂坏境中分辨特定声音）

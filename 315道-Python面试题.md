@@ -292,9 +292,10 @@ len, bin, hex, oct, dir, max, min, type, int
 #### 31. 一行代码实现9*9乘法表 
 ```
 print('\n'.join([' '.join([f'{y} * {x} = {x * y}' for y in range(1, x+1)]) for x in range(1,10)]))
-```
+
 # 先确定9*9乘法表的形式
 # 通过观察，从上到下，从左到右构造（第一个for循环是每行从左到右，第二个for循环是从上到下每一行）
+```
 
 #### 32. 如何安装第三方模块？以及用过哪些第三方模块？
 使用官方推荐的setuptools的包管理工具，easy -- install和pip。<br/>

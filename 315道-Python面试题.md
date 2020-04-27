@@ -283,5 +283,15 @@ print([m(2) for m in num()])  # 结果是[6, 6, 6, 6]
 # 将return返回生成器表达式就返回[0,2,4,6]
 ```
 
-29、列举常见的内置函数？
+#### 29. 列举常见的内置函数？
 len, bin, hex, oct, dir, max, min, type, int
+
+#### 30. filter、map、reduce的作用？
+(略)
+
+#### 31. 一行代码实现9*9乘法表 
+```
+print('\n'.join([' '.join([f'{y} * {x} = {x * y}' for y in range(1, x+1)]) for x in range(1,10)]))
+```
+# 先确定9*9乘法表的形式
+# 通过观察，从上到下，从左到右构造（第一个for循环是每行从左到右，第二个for循环是从上到下每一行）

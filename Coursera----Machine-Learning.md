@@ -39,6 +39,21 @@ Mitchell长期从事机器学习、认知神经学科等研究，全世界最经
 预测**离散输出值**问题
 
 ### 无监督学习
+"Unsupervised learning allows us to approach problems with little or no idea what our results should look like. We can derive structure from data where we don't necessarily know the effect of the variables.<br/>
+
+We can derive this structure by clustering the data based on relationships among the variables in the data.<br/>
+
+With unsupervised learning there is no feedback based on the prediction results."<br/>
+
+无监督学习使我们能够在不知道结果应该是什么的情况下处理问题。我们可以从不一定知道变量影响的数据中导出结构。<br/>
+
+我们可以根据数据中变量之间的关系对数据进行聚类，从而得出这种结构。<br/>
+
+对于无监督学习，没有基于预测结果的反馈。<br/>
+
+#### 无监督学习的常见方法
+##### 聚类(Clustering)：收集1000000个不同的基因，并找到一种方法，自动将这些基因分组，这些分组以某种方式相似或由不同变量（如寿命、位置、角色等）相关。
+##### 非聚类(Non-clustering)：“鸡尾酒会算法”，让你在混乱的环境中找到结构。（即在鸡尾酒会上从一堆声音中识别出个人声音和音乐）。
 
 #### 应用
 - 谷歌新闻：把类似主题新闻放到一处展示<br/>

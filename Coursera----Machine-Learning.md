@@ -23,3 +23,5 @@ Mitchell长期从事机器学习、认知神经学科等研究，全世界最经
 1. Supervised Learning (监督学习)<br/>
 2. Unsupervised Learning (无监督学习)<br/>
 3. 其他：强化学习，推荐系统等
+
+#### Supervised Learning

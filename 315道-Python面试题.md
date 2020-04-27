@@ -270,8 +270,15 @@ https://www.cnblogs.com/libochou/p/10150048.html
 ```v = dict.fromkeys([ 'k1' , 'k2' ],[])
 v['k1'].append(666)
 print(v)  # 结果等于{'k1': [666],'k2': [666]}
-v[‘k1’] = 777
+v['k1'] = 777
 print(v)  # 结果等于{'k1': 777,'k2': [666]}
 # 因为value是可变对象，并且使用append来添加元素，所有value的对象引用不变。
 ```
 
+#### 28. 求结果
+```
+def num():
+    return [lambda x:i*x for i in range(4)]  # 生成4个匿名函数
+print([m(2) for m in num()])  # 结果是[6, 6, 6, 6]
+# 将return返回生成器表达式就返回[0,2,4,6]
+```

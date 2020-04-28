@@ -348,7 +348,46 @@ print([x**2 for x in range(1,11)])
 #### 44. 如何在函数中设置一个全局变量？
 Global变量名
 
-#### 45.
+#### 45. logging模块的作用？以及应用场景？
+https://zhuanlan.zhihu.com/p/69071435
+
+#### 46. 请用代码简答实现stack
+https://www.cnblogs.com/zhuifeng-mayi/p/9215514.html
+
+#### 47. 常用字符串格式化哪几种？
+https://www.cnblogs.com/zhuifeng-mayi/p/9215546.html
+
+#### 48. 简述 生成器、迭代器、可迭代对象 以及应用场景？
+https://zhuanlan.zhihu.com/p/84548471
+https://www.zhihu.com/question/20829330/answer/133606850
+
+#### 49. 用Python实现一个二分查找的函数。
+https://blog.csdn.net/weixin_30379531/article/details/98459117
+```
+def binary_search(s, target):
+    s = sorted(s)
+    print(s)
+    start = 0
+    end = len(s) - 1
+    while end - start >= 0:
+        
+        mid = (end + start)//2
+        
+        if s[mid] == target:
+            return mid
+        elif s[mid] > target:
+            end -= 1
+        else:
+            start += 1
+    return -1
+
+s = [2,4,2,5,3,1]
+target = 2
+res = binary_search(s, target)
+print(res)  # 返回目标的index
+```
+
+
 
 
 

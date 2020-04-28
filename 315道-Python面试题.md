@@ -387,6 +387,40 @@ res = binary_search(s, target)
 print(res)  # 返回目标的index
 ```
 
+#### 50. 谈谈你对闭包的理解？
+https://www.cnblogs.com/petrolero/p/9794920.html<br/>
+https://www.zhihu.com/question/51402215/answer/556617311<br/>
+https://zhuanlan.zhihu.com/p/64931025
+
+#### 51. os和sys模块的作用？
+https://blog.csdn.net/CHERISHGF/article/details/105299681
+
+#### 52. 如何生成一个随机数？
+使用random模块
+
+#### 53. 如何使用Python删除一个文件？
+os.remove(path),删除文件path。如果path是一个目录，抛出osError错误。如果要删除目录，请使用rmdir（）方法。
+
+#### 54. 谈谈你对面向对象的理解？
+https://www.cnblogs.com/zhuifeng-mayi/p/9221455.html
+
+#### 55. Python面向对象中的继承有什么特点？
+https://www.cnblogs.com/HenryWEI/p/9663629.html
+https://www.cnblogs.com/zhuifeng-mayi/p/9221479.html
+
+#### 56. 面向对象深度优先和广度优先是什么？
+https://zhuanlan.zhihu.com/p/24986203
+https://blog.csdn.net/CHERISHGF/article/details/105300072
+
+#### 57. 面向对象中super的作用？
+https://blog.csdn.net/weixin_34341229/article/details/93408916
+
+#### 58. 是否使用过functools中的函数？其作用是什么？
+
+
+
+
+
 
 
 

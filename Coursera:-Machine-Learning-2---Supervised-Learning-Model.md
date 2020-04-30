@@ -1,2 +1,3 @@
 #### Linear Regression
 ![linar regression](https://user-images.githubusercontent.com/45193052/80676041-79478f00-8ae8-11ea-833e-714cbca62942.PNG)
+This model is called **linear regression** or this, for example, is actually linear regression **with one variable**, with the variable being x. Predicting all the prices as functions of one variable X. And another name for this model is **univariate linear regression**.

@@ -1,18 +1,18 @@
-### Linear Regression
+## Linear Regression
 
-#### linear Model
+### linear Model
 
 To describe the **supervised learning** problem slightly more formally, our goal is, given a **training set**, to learn a function h: X → Y so that h(x) is a “good” predictor for the corresponding value of y. For historical reasons, this function h is called **a hypothesis**.
 
 ![linear regression](https://user-images.githubusercontent.com/45193052/80676041-79478f00-8ae8-11ea-833e-714cbca62942.PNG)
 This model is called **linear regression** or this, for example, is actually linear regression **with one variable**, with the variable being x. Predicting all the prices as functions of one variable X. And another name for this model is **univariate linear regression**.
 
-#### Cost Function
+### Cost Function
 
-##### Parameter
+#### Parameter
 ![cost function](https://user-images.githubusercontent.com/45193052/80679454-769c6800-8aef-11ea-8f84-2989c17c6c5e.PNG)
 
-##### Cost Function
+#### Cost Function
 
 ![cost function](https://user-images.githubusercontent.com/45193052/80681304-fb3cb580-8af2-11ea-94d4-fac24d04e88e.PNG)
 
@@ -23,12 +23,12 @@ This function is otherwise called the **"Squared error function"**, or **"Mean s
 
 It turns out that these **squared error cost function** is a reasonable choice and works well for problems **for most regression programs**.
 
-##### Cost Function - Intuition 
+#### Cost Function - Intuition 
 ![cost function intuition](https://user-images.githubusercontent.com/45193052/80682732-a0588d80-8af5-11ea-814b-7fa6cadb3d66.png)
 ![cost function plot](https://user-images.githubusercontent.com/45193052/80683254-85d2e400-8af6-11ea-9f79-a6c787a8509d.png)
 ![best fitting](https://user-images.githubusercontent.com/45193052/80683602-10b3de80-8af7-11ea-8913-d2a3c6fa5ada.png)
 
-#### Gradient Descent
+### Gradient Descent
 ![gradient descent](https://user-images.githubusercontent.com/45193052/80685407-c122e200-8af9-11ea-9d87-5d73d81724b9.png)
 ![grdient descent intuition](https://user-images.githubusercontent.com/45193052/80689590-24b00e00-8b00-11ea-8368-828dbc0b10d0.png)
 

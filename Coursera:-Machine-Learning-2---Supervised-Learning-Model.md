@@ -33,4 +33,6 @@ It turns out that these **squared error cost function** is a reasonable choice a
 ### The Derivertive
 ![grdient descent intuition](https://user-images.githubusercontent.com/45193052/80689590-24b00e00-8b00-11ea-8368-828dbc0b10d0.png)
 ### The Learning Rate
+![learning rate](https://user-images.githubusercontent.com/45193052/80690199-0860a100-8b01-11ea-85eb-2b265416bf6f.PNG)
+
 

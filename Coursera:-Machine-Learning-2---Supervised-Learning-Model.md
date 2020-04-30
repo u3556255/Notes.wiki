@@ -1,5 +1,7 @@
 ### Linear Regression
 
+#### linear Model
+
 To describe the **supervised learning** problem slightly more formally, our goal is, given a **training set**, to learn a function h: X → Y so that h(x) is a “good” predictor for the corresponding value of y. For historical reasons, this function h is called **a hypothesis**.
 
 ![linear regression](https://user-images.githubusercontent.com/45193052/80676041-79478f00-8ae8-11ea-833e-714cbca62942.PNG)
@@ -7,5 +9,13 @@ This model is called **linear regression** or this, for example, is actually lin
 
 #### Cost Function
 
-##### parameter
+##### Parameter
 ![cost function](https://user-images.githubusercontent.com/45193052/80679454-769c6800-8aef-11ea-8f84-2989c17c6c5e.PNG)
+
+##### Cost Function
+
+We can measure the accuracy of our hypothesis function by using a cost function. 
+
+This function is otherwise called the "Squared error function", or "Mean squared error". The mean is halved 1/2 as a convenience for the computation of the gradient descent, as the derivative term of the square function will cancel out the 1/2 term. 
+
+It turns out that these squared error cost function is a reasonable choice and works well for problems for most regression programs.

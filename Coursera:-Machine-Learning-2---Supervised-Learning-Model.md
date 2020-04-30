@@ -30,5 +30,7 @@ It turns out that these **squared error cost function** is a reasonable choice a
 
 ### Gradient Descent
 ![gradient descent](https://user-images.githubusercontent.com/45193052/80685407-c122e200-8af9-11ea-9d87-5d73d81724b9.png)
+### The Derivertive
 ![grdient descent intuition](https://user-images.githubusercontent.com/45193052/80689590-24b00e00-8b00-11ea-8368-828dbc0b10d0.png)
+### the Learning Rate
 

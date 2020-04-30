@@ -14,6 +14,8 @@ This model is called **linear regression** or this, for example, is actually lin
 
 ##### Cost Function
 
+![cost function](https://user-images.githubusercontent.com/45193052/80681304-fb3cb580-8af2-11ea-94d4-fac24d04e88e.PNG)
+
 We can measure the accuracy of our hypothesis function by using a cost function. 
 
 This function is otherwise called the "Squared error function", or "Mean squared error". The mean is halved 1/2 as a convenience for the computation of the gradient descent, as the derivative term of the square function will cancel out the 1/2 term. 

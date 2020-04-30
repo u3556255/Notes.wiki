@@ -8,3 +8,4 @@ This model is called **linear regression** or this, for example, is actually lin
 #### Cost Function
 
 ##### parameter
+![cost function](https://user-images.githubusercontent.com/45193052/80679454-769c6800-8aef-11ea-8f84-2989c17c6c5e.PNG)

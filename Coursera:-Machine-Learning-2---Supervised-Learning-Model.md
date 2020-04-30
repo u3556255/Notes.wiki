@@ -30,13 +30,16 @@ It turns out that these **squared error cost function** is a reasonable choice a
 
 ### Gradient Descent
 ![gradient descent](https://user-images.githubusercontent.com/45193052/80685407-c122e200-8af9-11ea-9d87-5d73d81724b9.png)
-### The Derivertive
+#### The Derivertive
 ![grdient descent intuition](https://user-images.githubusercontent.com/45193052/80689590-24b00e00-8b00-11ea-8368-828dbc0b10d0.png)
 ![text](https://user-images.githubusercontent.com/45193052/80691187-7d80a600-8b02-11ea-83f5-48f2148e37ef.PNG)
-### The Learning Rate
+#### The Learning Rate
 ![learning rate](https://user-images.githubusercontent.com/45193052/80690199-0860a100-8b01-11ea-85eb-2b265416bf6f.PNG)
-### The Local Minimum
+#### The Local Minimum
 ![local minimum](https://user-images.githubusercontent.com/45193052/80690967-237fe080-8b02-11ea-95c9-ac6e39da7fb5.png)
-### The Smaller Step
+#### The Smaller Step
 ![gradient descent smaller step](https://user-images.githubusercontent.com/45193052/80690582-98064f80-8b01-11ea-860e-39b0e57c01af.png)
+
+### The Gradient Descent for Linear Regression
+![linear regression partial derivative](https://user-images.githubusercontent.com/45193052/80693019-fe40a180-8b04-11ea-8733-c8951cf57f5f.png)
 

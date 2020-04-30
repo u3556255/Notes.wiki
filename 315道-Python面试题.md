@@ -96,7 +96,7 @@ for i in range(len(temp)):
 res = "".join(temp)
 print(int(res, 2))
 ```
-#### 9. python递归的最大层数？
+#### 9. Python递归的最大层数？
 Python的最大递归层数是可以设置的,默认的在window上的最大递归层数是998
 可以通过sys.setrecursionlimit()进行设置,但是一般默认不会超过3925-3929这个范围。
 

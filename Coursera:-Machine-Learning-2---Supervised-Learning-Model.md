@@ -32,6 +32,20 @@ It turns out that these **squared error cost function** is a reasonable choice a
 ![gradient descent](https://user-images.githubusercontent.com/45193052/80685407-c122e200-8af9-11ea-9d87-5d73d81724b9.png)
 ### The Derivertive
 ![grdient descent intuition](https://user-images.githubusercontent.com/45193052/80689590-24b00e00-8b00-11ea-8368-828dbc0b10d0.png)
+Regardless of the slope's sign for \frac{d}{d\theta_1} J(\theta_1) 
+dθ 
+1
+​	 
+d
+​	 J(θ 
+1
+​	 ), \theta_1θ 
+1
+​	  eventually converges to its minimum value. The following graph shows that when the slope is negative, the value of \theta_1θ 
+1
+​	  increases and when it is positive, the value of \theta_1θ 
+1
+​	  decreases.
 ### The Learning Rate
 ![learning rate](https://user-images.githubusercontent.com/45193052/80690199-0860a100-8b01-11ea-85eb-2b265416bf6f.PNG)
 ### The Local Minimum

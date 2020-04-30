@@ -36,6 +36,6 @@ It turns out that these **squared error cost function** is a reasonable choice a
 ![learning rate](https://user-images.githubusercontent.com/45193052/80690199-0860a100-8b01-11ea-85eb-2b265416bf6f.PNG)
 ### The Local Minimum
 ![local minimum](https://user-images.githubusercontent.com/45193052/80690967-237fe080-8b02-11ea-95c9-ac6e39da7fb5.png)
-### The Samller Step
+### The Smaller Step
 ![gradient descent smaller step](https://user-images.githubusercontent.com/45193052/80690582-98064f80-8b01-11ea-860e-39b0e57c01af.png)
 

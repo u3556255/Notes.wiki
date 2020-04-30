@@ -43,3 +43,6 @@ It turns out that these **squared error cost function** is a reasonable choice a
 ### The Gradient Descent for Linear Regression
 ![linear regression partial derivative](https://user-images.githubusercontent.com/45193052/80693019-fe40a180-8b04-11ea-8733-c8951cf57f5f.png)
 
+### "Batch" Gradient Descent
+![batch Gradient Descent](https://user-images.githubusercontent.com/45193052/80694941-c555fc00-8b07-11ea-8f85-3b44313b7e33.PNG)
+

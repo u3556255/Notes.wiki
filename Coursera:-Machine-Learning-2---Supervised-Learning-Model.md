@@ -23,4 +23,6 @@ This function is otherwise called the **"Squared error function"**, or **"Mean s
 
 It turns out that these **squared error cost function** is a reasonable choice and works well for problems **for most regression programs**.
 
-#### Cost Function - Intuition I
+#### Cost Function - Intuition 
+![cost function intuition](https://user-images.githubusercontent.com/45193052/80682732-a0588d80-8af5-11ea-814b-7fa6cadb3d66.png)
+![cost function plot](https://user-images.githubusercontent.com/45193052/80683254-85d2e400-8af6-11ea-9f79-a6c787a8509d.png)

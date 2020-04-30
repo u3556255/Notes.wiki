@@ -29,4 +29,5 @@ It turns out that these **squared error cost function** is a reasonable choice a
 ![best fitting](https://user-images.githubusercontent.com/45193052/80683602-10b3de80-8af7-11ea-8913-d2a3c6fa5ada.png)
 
 #### Gradient Descent
+![gradient descent](https://user-images.githubusercontent.com/45193052/80685407-c122e200-8af9-11ea-9d87-5d73d81724b9.png)
 

@@ -12,3 +12,7 @@ This isn't always true but this is the more common notation where we use lower c
 
 ### Arithmetic operations
 ---------------------------
+![matric addition](https://user-images.githubusercontent.com/45193052/81044838-a11f6400-8ee7-11ea-93e5-0ed378616648.png)
+
+
+

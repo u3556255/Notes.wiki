@@ -30,6 +30,8 @@ This isn't always true but this is the more common notation where we use lower c
 ![example](https://user-images.githubusercontent.com/45193052/81066971-89100a80-8f10-11ea-8bad-e68cbac9bea1.png)
 ![example](https://user-images.githubusercontent.com/45193052/81068071-56ffa800-8f12-11ea-8f7c-eebd8ba343c8.png)
 ![Matrix-Matrix Multiplication](https://user-images.githubusercontent.com/45193052/81068290-b3fb5e00-8f12-11ea-8e1b-f4036559818c.PNG)
+### Matrix Multiplication Properties
+----------------------------------
 
 
 

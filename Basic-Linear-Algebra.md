@@ -1,4 +1,5 @@
 ### Basic concept
+--------------------
 ![matric representation](https://user-images.githubusercontent.com/45193052/81042624-1dfc0f00-8ee3-11ea-8d60-bc50fb8cd309.png)
 ![matric notation](https://user-images.githubusercontent.com/45193052/81042906-c316e780-8ee3-11ea-9913-9ff7258648f5.png)
 ![vector](https://user-images.githubusercontent.com/45193052/81043515-ed1cd980-8ee4-11ea-95f0-e128142df51f.png)
@@ -9,4 +10,5 @@ the arrays can either be indexed starting from one. It turns out that in most of
 This isn't always true but this is the more common notation where we use lower case "Y" for referring to vector and we usually use upper case to refer to a matrix.
 ![notation and terms](https://user-images.githubusercontent.com/45193052/81043955-e0e54c00-8ee5-11ea-8c46-008fef94be4c.png)
 
-### Arithmetic ope
+### Arithmetic operations
+---------------------------

@@ -26,6 +26,7 @@ This isn't always true but this is the more common notation where we use lower c
 
 ### Matrix Matrix Multiplication
 ----------------------------------
+![detail](https://user-images.githubusercontent.com/45193052/81066157-4568d100-8f0f-11ea-8027-145bf9b7c10c.png)
 
 
 

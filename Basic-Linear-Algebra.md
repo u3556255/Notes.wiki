@@ -22,6 +22,7 @@ This isn't always true but this is the more common notation where we use lower c
 ![details](https://user-images.githubusercontent.com/45193052/81048960-e0ea4980-8eef-11ea-8206-4905db82b373.png)
 ![example](https://user-images.githubusercontent.com/45193052/81049362-a2a15a00-8ef0-11ea-91dc-7508efbac46a.png)
 ![example](https://user-images.githubusercontent.com/45193052/81051580-88697b00-8ef4-11ea-9601-4b4f0a9ef11a.png)
+![Matrix-Vector Multiplication](https://user-images.githubusercontent.com/45193052/81051696-c6669f00-8ef4-11ea-8a54-1f42db5d14e6.PNG)
 
 
 

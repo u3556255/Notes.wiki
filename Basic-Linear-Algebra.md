@@ -14,6 +14,7 @@ This isn't always true but this is the more common notation where we use lower c
 ---------------------------
 ![matric addition](https://user-images.githubusercontent.com/45193052/81044838-a11f6400-8ee7-11ea-93e5-0ed378616648.png)
 ![scalar multiplication](https://user-images.githubusercontent.com/45193052/81045188-489c9680-8ee8-11ea-827a-b22f4ba592ae.png)
+![combination of operands](https://user-images.githubusercontent.com/45193052/81045631-28b9a280-8ee9-11ea-9a64-fd2a9ce775c3.png)
 
 
 

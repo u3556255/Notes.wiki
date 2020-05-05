@@ -36,6 +36,7 @@ This isn't always true but this is the more common notation where we use lower c
 ![associative](https://user-images.githubusercontent.com/45193052/81069150-186aed00-8f14-11ea-926d-c0b6d84121e3.png)
 ![identity matrix](https://user-images.githubusercontent.com/45193052/81069832-03db2480-8f15-11ea-96c2-270470fbceda.png)
 ![property](https://user-images.githubusercontent.com/45193052/81069865-0d648c80-8f15-11ea-9cee-37febe34a645.PNG)
+![inverse](https://user-images.githubusercontent.com/45193052/81070906-81536480-8f16-11ea-8132-3a53d58920f3.png)
 
 
 

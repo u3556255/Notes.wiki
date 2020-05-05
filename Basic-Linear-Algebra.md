@@ -6,3 +6,5 @@ vectors are a subset of matrices
 the arrays can either be indexed starting from one. It turns out that in most of math, the one index version is more common For a lot of machine learning applications, zero index vectors gives us a more convenient notation.
 
 This isn't always true but this is the more common notation where we use lower case "Y" for referring to vector and we usually use upper case to refer to a matrix.
+![notation and terms](https://user-images.githubusercontent.com/45193052/81043955-e0e54c00-8ee5-11ea-8c46-008fef94be4c.png)
+

@@ -16,11 +16,13 @@ This isn't always true but this is the more common notation where we use lower c
 ![scalar multiplication](https://user-images.githubusercontent.com/45193052/81045188-489c9680-8ee8-11ea-827a-b22f4ba592ae.png)
 ![combination of operands](https://user-images.githubusercontent.com/45193052/81045631-28b9a280-8ee9-11ea-9a64-fd2a9ce775c3.png)
 ![Additional and Scalar Multiplication](https://user-images.githubusercontent.com/45193052/81045744-60284f00-8ee9-11ea-8d76-88f215c666a1.PNG)
-### Arithmetic operations (Matrix Vector Multiplication)
+### Arithmetic Operations (Matrix Vector Multiplication)
 ---------------------------
 ![example](https://user-images.githubusercontent.com/45193052/81048643-4a1d8d00-8eef-11ea-99b0-e2b758e900d4.png)
 ![details](https://user-images.githubusercontent.com/45193052/81048960-e0ea4980-8eef-11ea-8206-4905db82b373.png)
 ![example](https://user-images.githubusercontent.com/45193052/81049362-a2a15a00-8ef0-11ea-91dc-7508efbac46a.png)
+![example](https://user-images.githubusercontent.com/45193052/81051580-88697b00-8ef4-11ea-9601-4b4f0a9ef11a.png)
+
 
 
 

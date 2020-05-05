@@ -19,6 +19,8 @@ This isn't always true but this is the more common notation where we use lower c
 ### Arithmetic operations (Matrix Vector Multiplication)
 ---------------------------
 ![example](https://user-images.githubusercontent.com/45193052/81048643-4a1d8d00-8eef-11ea-99b0-e2b758e900d4.png)
+![details](https://user-images.githubusercontent.com/45193052/81048960-e0ea4980-8eef-11ea-8206-4905db82b373.png)
+
 
 
 
